@@ -1,6 +1,6 @@
 cask "nuvi" do
-  version "2.5.0"
-  sha256 "9ccc939f6557a6915a1035ab4148aba566a91ab0695e21303ca43ef776b5726c"
+  version "2.5.1"
+  sha256 "0e6ae80fab3dd5d47710093ab0b04b3859c99151eab34f5da7fda2b97a352f99"
 
   url "https://github.com/ForLess01/Nuvi_STT/releases/download/v#{version}/Nuvi.zip"
   name "Nuvi"
