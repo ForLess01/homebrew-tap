@@ -1,13 +1,13 @@
 cask "nuvi" do
-  version "2.5.3"
-  sha256 "b13f77276ccf3724c86acb242b5134db90dad1f9985fa58d4d391503bb4dbf22"
+  version "2.6.0"
+  sha256 "3ae6ef0e4fdd051c873414c031f7bf128eb61a4a44c063e1810c5b84d7a2d199"
 
   url "https://github.com/ForLess01/Nuvi_STT/releases/download/v#{version}/Nuvi.zip"
   name "Nuvi"
   desc "Native macOS menu-bar dictation app with a ferrofluid visualizer"
   homepage "https://github.com/ForLess01/Nuvi_STT"
 
-  depends_on macos: :tahoe
+  depends_on macos: ">= :sequoia"
   depends_on arch: :arm64
 
   app "Nuvi.app"
