@@ -7,7 +7,7 @@ cask "nuvi" do
   desc "Native macOS menu-bar dictation app with a ferrofluid visualizer"
   homepage "https://github.com/ForLess01/Nuvi_STT"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "Nuvi.app"
